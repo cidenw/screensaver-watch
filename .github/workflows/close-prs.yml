@@ -1,0 +1,21 @@
+name: Close pull requests
+
+# This project does not accept contributions. This workflow only comments on
+# and closes incoming pull requests; it never checks out or runs PR code.
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          gh pr close "$PR_URL" --comment "Thanks for the interest, but this project is published as-is and is not accepting contributions. You are welcome to fork it under the MIT licence."
