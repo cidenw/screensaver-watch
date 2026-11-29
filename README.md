@@ -4,6 +4,10 @@ A tiny Windows overlay that shows **how long until your screensaver starts** and
 
 Developed with [Claude](https://claude.com/claude-code). Free for everyone under the MIT licence.
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="Screensaver Watch overlay showing a 01:00 countdown and the power requests list" width="300">
+</p>
+
 ## Features
 
 - Live countdown to the screensaver, with a progress bar.
